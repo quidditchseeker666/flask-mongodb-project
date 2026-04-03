@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask MongoDB Project</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Flask MongoDB Project</h1>
+        <p>Welcome to the Flask application with MongoDB Atlas integration.</p>
+        
+        <div class="card">
+            <h2>📡 Available Routes</h2>
+            <ul class="route-list">
+                <li>
+                    <a href="{{ url_for('api') }}" target="_blank">
+                        <span class="method">GET</span> /api
+                    </a>
+                    <span class="desc">Returns JSON data from backend file</span>
+                </li>
+                <li>
+                    <a href="{{ url_for('form') }}">
+                        <span class="method post">GET/POST</span> /form
+                    </a>
+                    <span class="desc">Submit data to MongoDB Atlas</span>
+                </li>
+                <li>
+                    <a href="{{ url_for('get_entries') }}" target="_blank">
+                        <span class="method">GET</span> /api/entries
+                    </a>
+                    <span class="desc">View all submitted entries</span>
+                </li>
+            </ul>
+        </div>
+        
+        <div class="card">
+            <h2>✨ Features</h2>
+            <ul class="feature-list">
+                <li>✅ API endpoint returning JSON from file</li>
+                <li>✅ Form submission to MongoDB Atlas</li>
+                <li>✅ Success page redirect on successful submission</li>
+                <li>✅ Error display on same page if submission fails</li>
+                <li>✅ Data validation</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
